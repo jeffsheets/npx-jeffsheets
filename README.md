@@ -9,12 +9,6 @@ Via npx:
 npx jeffsheets
 ```
 
-Or install globally:
-```bash
-npm install -g jeffsheets
-jeffsheets
-```
-
 That's it! You'll see my contact info displayed in a nice terminal box.
 
 ## What it does
@@ -28,20 +22,12 @@ Displays a terminal business card with:
 ## Local development
 
 ```bash
-git clone https://github.com/jeffsheets/npx-jeffsheets.git
-cd npx-jeffsheets
 npm install
 npm test
 ```
 
 ## Inspiration
 
-This project was inspired by the awesome work of:
-- [Ashley McNamara's ashley.dev-card](https://github.com/ashleymcnamara/ashley.dev-card)
-- [Tierney Cyren's bitandbang](https://github.com/bnb/bitandbang)
-
-Want to create your own terminal business card? Fork this repo and make it yours!
-
-## License
-
-MIT
+This project was inspired by:
+- https://github.com/ashleymcnamara/ashley.dev-card
+- https://github.com/bnb/bitandbang

@@ -10,10 +10,6 @@
     "test": "node card.js"
   },
   "keywords": [
-    "business-card",
-    "card",
-    "terminal",
-    "npx",
     "jeffsheets"
   ],
   "author": "Jeff Sheets",
