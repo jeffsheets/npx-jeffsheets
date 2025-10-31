@@ -1,0 +1,29 @@
+{
+  "name": "jeffsheets",
+  "version": "1.0.0",
+  "description": "Jeff Sheets' personal business card for the terminal",
+  "main": "card.js",
+  "bin": {
+    "jeffsheets": "./card.js"
+  },
+  "scripts": {
+    "test": "node card.js"
+  },
+  "keywords": [
+    "business-card",
+    "card",
+    "terminal",
+    "npx",
+    "jeffsheets"
+  ],
+  "author": "Jeff Sheets",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeffsheets/npx-jeffsheets"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "boxen": "^5.1.2"
+  }
+}
